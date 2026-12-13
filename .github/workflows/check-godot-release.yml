@@ -47,7 +47,7 @@ jobs:
             exit 1
           fi
 
-          # Strip the "-stable" suffix to get the plain version number (e.g. "4.6.1")
+          # Strip the "-stable" suffix to get the plain version number (e.g. "4.8")
           VERSION="${LATEST_TAG%-stable}"
           echo "Latest stable Godot version: $VERSION"
           echo "new_version=$VERSION" >> "$GITHUB_OUTPUT"
